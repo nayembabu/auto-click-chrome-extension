@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      width: 300px;
+      padding: 15px;
+      font-family: Arial, sans-serif;
+    }
+    .control-group {
+      margin-bottom: 10px;
+    }
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+    input {
+      width: 100%;
+      padding: 5px;
+      margin-bottom: 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      box-sizing: border-box;
+    }
+    button {
+      width: 100%;
+      padding: 10px;
+      margin: 5px 0;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    .start-btn {
+      background-color: #4CAF50;
+      color: white;
+    }
+    .stop-btn {
+      background-color: #f44336;
+      color: white;
+    }
+    .status {
+      margin-top: 10px;
+      padding: 10px;
+      border-radius: 4px;
+      text-align: center;
+    }
+    .status.active {
+      background-color: #c8e6c9;
+      color: #2e7d32;
+    }
+    .status.inactive {
+      background-color: #ffcdd2;
+      color: #c62828;
+    }
+  </style>
+</head>
+<body>
+  <h2>Auto Clicker</h2>
+  
+  <div class="control-group">
+    <label for="bottomSelector">Bottom Element Selector:</label>
+    <input type="text" id="bottomSelector" placeholder="e.g., .button-bottom, #btn-click" value="">
+  </div>
+
+  <div class="control-group">
+    <label for="topSelector">Top Element Selector:</label>
+    <input type="text" id="topSelector" placeholder="e.g., .button-top, #btn-top" value="">
+  </div>
+
+  <div class="control-group">
+    <label for="interval">Click Interval (milliseconds):</label>
+    <input type="number" id="interval" min="100" value="1000">
+  </div>
+
+  <button class="start-btn" id="startBtn">Start Clicking</button>
+  <button class="stop-btn" id="stopBtn" disabled>Stop Clicking</button>
+
+  <div id="status" class="status inactive">Not Running</div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
